@@ -21,6 +21,7 @@
   <a href="https://huggingface.co/ChiSu001/SAT-HMR"><img alt="Hugging Face Models" src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-ffab41"></a> 
 </div>
 
+> 🚀 Check out **[SAT-X](https://github.com/ChiSu001/SAT-X)**, our extension of SAT-HMR for **real-time multi-person whole-body mesh estimation**, including articulated hands and facial expressions.
 
 <div align="center">
   <img src="figures/results.png" width="70%">
